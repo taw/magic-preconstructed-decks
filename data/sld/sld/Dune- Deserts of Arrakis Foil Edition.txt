@@ -1,0 +1,9 @@
+// NAME: Dune: Deserts of Arrakis Foil Edition
+// SOURCE: https://secretlair.wizards.com/us/product/1255782
+// DATE: 2026-12-02
+1 [SLD:2920] Shai-Hulud [foil]
+1 [SLD:2921] Weathered Wayfarer [foil]
+1 [SLD:2922] Sandwurm Convergence [foil]
+1 [SLD:2923] Blackblade Reforged [foil]
+1 [SLD:2924] Quicksilver Amulet [foil]
+1 [SLD:2925] Wurm [foil] [token]

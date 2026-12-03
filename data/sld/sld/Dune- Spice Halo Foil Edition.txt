@@ -1,0 +1,9 @@
+// NAME: Dune: Spice Halo Foil Edition
+// SOURCE: https://secretlair.wizards.com/us/product/1255784
+// DATE: 2026-12-02
+1 [SLD:2926] Halo Fountain [foil]
+1 [SLD:2927] Revel in Riches [foil]
+1 [SLD:2928] Hedge Shredder [foil]
+1 [SLD:2929] Cultivator's Caravan [foil]
+1 [SLD:2930] Darksteel Forge [foil]
+1 [SLD:2931] Treasure [foil] [token]
