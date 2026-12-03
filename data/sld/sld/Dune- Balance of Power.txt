@@ -1,0 +1,11 @@
+// NAME: Dune: Balance of Power
+// SOURCE: https://secretlair.wizards.com/us/product/1255781
+// DATE: 2026-12-02
+1 [SLD:2912] Paul Atreides, Ducal Heir
+1 [SLD:2913] Reverend Mother Jessica
+1 [SLD:2914] Padishah Emperor Shaddam IV
+1 [SLD:2915] Baron Vladimir Harkonnen
+1 [SLD:2916] Chani, Blade of Sietch Tabr
+1 [SLD:2917] Mohiam, Imperial Truthsayer
+1 [SLD:2918] Muad'Dib, Prophet Foretold
+1 [SLD:2919] Princess Irulan Corrino
