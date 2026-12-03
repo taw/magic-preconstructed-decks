@@ -3,7 +3,6 @@
 "Lifetime" Pass Holder
 "Name Sticker" Goblin
 "Rumors of My Death . . ."
-"The Ignoble Serpent"
 "Zekes, Acid Rock Fan"
 +2 Mace
 17-Year Cicadas
@@ -31699,6 +31698,7 @@ The Night of the Doctor
 The Ninth Doctor
 The Nipton Lottery
 The No Mana Bard
+The Noble Serpent
 The Notary Hobbits
 The Octopus Official
 The Odd Acorn Gang
