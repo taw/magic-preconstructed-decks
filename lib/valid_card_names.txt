@@ -3,7 +3,6 @@
 "Lifetime" Pass Holder
 "Name Sticker" Goblin
 "Rumors of My Death . . ."
-"Zekes, Acid Rock Fan"
 +2 Mace
 17-Year Cicadas
 1996 World Champion
@@ -36087,6 +36086,7 @@ Xathrid Gorgon
 Xathrid Necromancer
 Xathrid Slyblade
 Xavier Sal, Infested Captain
+Xeketh, Revenist Faithful
 Xenagos Ascended
 Xenagos's Scorn
 Xenagos's Strike
