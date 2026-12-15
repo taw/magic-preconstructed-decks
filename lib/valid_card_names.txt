@@ -10385,6 +10385,7 @@ Feisty Spikeling
 Feisty Stegosaurus
 Feiyi Snake
 Feldon of the Third Path
+Feldon's Candy Cane
 Feldon's Cane
 Feldon, Ronom Excavator
 Felhide Brawler
@@ -14176,6 +14177,7 @@ Hero's Uncle
 Heroes Remembered
 Heroes for Hire
 Heroes in a Half Shell
+Heroes of Bloomburrow
 Heroes of Kamigawa
 Heroes of the Revel
 Heroes' Bane
