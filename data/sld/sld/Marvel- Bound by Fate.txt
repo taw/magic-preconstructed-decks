@@ -1,0 +1,9 @@
+// NAME: Marvel: Bound by Fate
+// SOURCE: https://secretlair.wizards.com/us/product/1253701
+// DATE: 2026-12-17
+1 [SLD:2600] Wrath of God
+1 [SLD:2601] Bolt Bend
+1 [SLD:2602] Whir of Invention
+1 [SLD:2603] Decree of Pain
+1 [SLD:2604] Red Elemental Blast
+1 [SLD:2605] Blue Elemental Blast
