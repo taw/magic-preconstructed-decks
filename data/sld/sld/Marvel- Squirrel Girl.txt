@@ -1,0 +1,9 @@
+// NAME: Marvel: Squirrel Girl
+// SOURCE: https://secretlair.wizards.com/us/product/1253703
+// DATE: 2026-12-17
+1 [SLD:2583] Druid's Call
+1 [SLD:2584] Honored Dreyleader
+1 [SLD:2585] Scurry of Squirrels
+1 [SLD:2586] Squirrel Nest
+1 [SLD:2587] Sol Ring
+1 [SLD:2588] Swarmyard

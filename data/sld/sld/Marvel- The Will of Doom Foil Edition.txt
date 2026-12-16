@@ -1,0 +1,8 @@
+// NAME: Marvel: The Will of Doom Foil Edition
+// SOURCE: https://secretlair.wizards.com/us/product/1253704
+// DATE: 2026-12-17
+1 [SLD:2606] Praetor's Grasp [foil]
+1 [SLD:2607] Court of Ambition [foil]
+1 [SLD:2608] Infernal Grasp [foil]
+1 [SLD:2609] Necropotence [foil]
+1 [SLD:2610] Command Tower [foil]
