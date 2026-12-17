@@ -1,0 +1,9 @@
+// NAME: Marvel: Squirrel Girl Foil Edition
+// SOURCE: https://secretlair.wizards.com/us/product/1253702
+// DATE: 2026-12-17
+1 [SLD:2583] Druid's Call [foil]
+1 [SLD:2584] Honored Dreyleader [foil]
+1 [SLD:2585] Scurry of Squirrels [foil]
+1 [SLD:2586] Squirrel Nest [foil]
+1 [SLD:2587] Sol Ring [foil]
+1 [SLD:2588] Swarmyard [foil]
