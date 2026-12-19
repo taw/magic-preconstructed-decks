@@ -86,3 +86,6 @@ COMMANDER: 1 Zada, Hedron Grinder [SLD:2406] [foil]
 Sideboard
 4 Goblin [SLD:2421] [foil] [token]
 1 Storm Counter [SLD:2422] [foil] [token]
+
+Display Commander
+1 Zada, Hedron Grinder [SLD:2423] [foil]
